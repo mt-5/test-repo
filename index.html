@@ -1,1 +1,130 @@
-<!DOCTYPE html><html><head><title>Test Repo</title></head><body><h1>Hello from Vercel! 🦞</h1></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You 💐</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            font-family: 'Georgia', serif;
+            overflow: hidden;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            animation: fadeIn 1.5s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h1 {
+            color: #d63384;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .message {
+            color: #6b5b95;
+            font-size: 1.3em;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        
+        .signature {
+            color: #d63384;
+            font-style: italic;
+            font-size: 1.2em;
+        }
+        
+        /* Flower decorations */
+        .flower {
+            position: absolute;
+            font-size: 40px;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .flower:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .flower:nth-child(2) { top: 20%; right: 15%; animation-delay: 0.5s; }
+        .flower:nth-child(3) { bottom: 15%; left: 20%; animation-delay: 1s; }
+        .flower:nth-child(4) { bottom: 25%; right: 10%; animation-delay: 1.5s; }
+        .flower:nth-child(5) { top: 50%; left: 5%; animation-delay: 0.3s; }
+        .flower:nth-child(6) { top: 40%; right: 5%; animation-delay: 0.8s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(10deg); }
+        }
+        
+        .hearts {
+            position: absolute;
+            font-size: 24px;
+            animation: drift 4s ease-in-out infinite;
+        }
+        
+        .hearts:nth-child(7) { top: 30%; left: 25%; animation-delay: 0.2s; }
+        .hearts:nth-child(8) { top: 60%; right: 20%; animation-delay: 1.2s; }
+        .hearts:nth-child(9) { bottom: 40%; left: 15%; animation-delay: 2s; }
+        
+        @keyframes drift {
+            0%, 100% { transform: translateY(0) scale(1); opacity: 0.7; }
+            50% { transform: translateY(-20px) scale(1.2); opacity: 1; }
+        }
+        
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: gold;
+            border-radius: 50%;
+            animation: sparkle 2s ease-in-out infinite;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="flower">🌸</div>
+    <div class="flower">🌺</div>
+    <div class="flower">🌷</div>
+    <div class="flower">🌹</div>
+    <div class="flower">💮</div>
+    <div class="flower">🌻</div>
+    
+    <div class="hearts">💕</div>
+    <div class="hearts">❤️</div>
+    <div class="hearts">💗</div>
+    
+    <div class="container">
+        <h1>Thank You! 💐</h1>
+        <p class="message">
+            Thank you for cleaning the house and making it so cozy and warm.<br><br>
+            Your hard work means so much to me. I appreciate everything you do<br>
+            more than words can say. You make our home feel like paradise. 🏠💖
+        </p>
+        <p class="signature">With all my love,<br>Maciek 🦞</p>
+    </div>
+</body>
+</html>
